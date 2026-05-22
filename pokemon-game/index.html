@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Memory Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo-area">
+      <span class="pokeball-icon">⚪</span>
+      <h1 class="game-title">Pokémon<br><span>Memory</span></h1>
+    </div>
+    <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+  </header>
+
+  <!-- CONTROLS -->
+  <section class="controls-bar">
+    <div class="difficulty-group">
+      <span class="control-label">Difficulty</span>
+      <div class="diff-buttons">
+        <button class="diff-btn active" data-diff="easy">Easy</button>
+        <button class="diff-btn" data-diff="medium">Medium</button>
+        <button class="diff-btn" data-diff="hard">Hard</button>
+      </div>
+    </div>
+    <div class="action-buttons">
+      <button class="btn btn-start" id="startBtn">▶ Start</button>
+      <button class="btn btn-reset" id="resetBtn" disabled>↺ Reset</button>
+      <button class="btn btn-powerup" id="powerupBtn" disabled title="Peek at all cards for 2 seconds!">⚡ Peek</button>
+    </div>
+  </section>
+
+  <!-- STATUS BAR -->
+  <section class="status-bar" id="statusBar">
+    <div class="stat-card">
+      <span class="stat-label">Time</span>
+      <span class="stat-value" id="timerDisplay">--</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Clicks</span>
+      <span class="stat-value" id="clicksDisplay">0</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Matched</span>
+      <span class="stat-value" id="matchedDisplay">0</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Remaining</span>
+      <span class="stat-value" id="remainingDisplay">--</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Total Pairs</span>
+      <span class="stat-value" id="totalDisplay">--</span>
+    </div>
+  </section>
+
+  <!-- GAME GRID -->
+  <main class="game-area">
+    <div id="game_grid"></div>
+    <div class="start-prompt" id="startPrompt">
+      <div class="prompt-inner">
+        <div class="prompt-ball">⚽</div>
+        <p>Choose a difficulty<br>and press <strong>Start</strong>!</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- OVERLAY MESSAGE -->
+  <div class="overlay" id="overlay" hidden>
+    <div class="overlay-box">
+      <div class="overlay-icon" id="overlayIcon"></div>
+      <h2 class="overlay-title" id="overlayTitle"></h2>
+      <p class="overlay-msg" id="overlayMsg"></p>
+      <button class="btn btn-start" id="overlayPlayAgain">Play Again</button>
+    </div>
+  </div>
+
+  <!-- LOADING SPINNER -->
+  <div class="loading-screen" id="loadingScreen" hidden>
+    <div class="pokeball-spin"></div>
+    <p>Catching Pokémon…</p>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

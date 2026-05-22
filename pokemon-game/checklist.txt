@@ -1,0 +1,20 @@
+Student Name: [YOUR NAME]
+Student Set: [YOUR SET]
+
+Assignment 3 Self-Graded Checklist
+
+[x] Each game played, a new set of randomly determined Pokemon cards are shown. (10 marks)
+[x] Cards flip when clicked. (2 marks)
+[x] If the user clicks on the same card twice, do nothing. (2 marks)
+[x] If the user clicks on a card that is already matched, do nothing. (2 marks)
+[x] If the user clicks on a card while two cards are already flipped or are currently flipping, do nothing. (2 marks)
+[x] Winning Event is implemented: If the user matches all the cards, a winning message is displayed. (7 marks)
+[x] Losing Event is implemented: If the timer times out before all matches are found, a losing message is displayed. (7 marks)
+[x] Status section shows the number of clicks the user has made, the number of pairs left, number of pairs matched, total number of pairs, and game timer. (7 marks)
+[x] Start and Reset buttons are added to the game. (7 marks)
+[x] Difficulty levels are added to the game (easy: 3 pairs/60s, medium: 6 pairs/90s, hard: 10 pairs/120s). (7 marks)
+[x] Themes are added to the game (light and dark mode toggle). (7 marks)
+[x] Power-up logic is added to the game (Peek button reveals all cards for 2 seconds, usable once per game). (7 marks)
+[x] The website has an appealing, professional and consistent look. (10 marks)
+
+70/70
